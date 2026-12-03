@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 570" width="1200" height="570"
+     font-family="DejaVu Sans" font-size="17" fill="#c9d1d9">
+  <rect width="1200" height="570" fill="#0d1117"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8b949e"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="52" font-size="26">Agent setup: the parts</text>
+
+  <!-- Devices -->
+  <rect x="40" y="150" width="180" height="340" rx="14" fill="none" stroke="#7ee787" stroke-dasharray="8 6"/>
+  <text x="56" y="176" fill="#7ee787">My devices</text>
+  <rect x="55" y="195" width="150" height="80" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="130" y="228" text-anchor="middle" font-size="20">PC</text>
+  <text x="130" y="254" text-anchor="middle" font-size="15" fill="#8b949e">SSH, key only</text>
+  <rect x="55" y="330" width="150" height="80" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="130" y="363" text-anchor="middle" font-size="20">Phone</text>
+  <text x="130" y="389" text-anchor="middle" font-size="15" fill="#8b949e">Claude app, relay</text>
+
+  <!-- Home server -->
+  <rect x="300" y="110" width="700" height="420" rx="14" fill="none" stroke="#f2cc60" stroke-dasharray="8 6"/>
+  <text x="316" y="138" fill="#f2cc60">Home Linux server</text>
+
+  <!-- Sandbox -->
+  <rect x="320" y="150" width="260" height="240" rx="14" fill="none" stroke="#ff7b72" stroke-dasharray="8 6"/>
+  <text x="336" y="176" fill="#ff7b72">OS sandbox</text>
+  <rect x="335" y="195" width="230" height="80" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="450" y="228" text-anchor="middle" font-size="20">Agent sessions</text>
+  <text x="450" y="254" text-anchor="middle" font-size="15" fill="#8b949e">Claude Code</text>
+  <text x="336" y="310" font-size="15" fill="#8b949e">writes code, scratch only</text>
+  <text x="336" y="334" font-size="15" fill="#8b949e">no credentials, no settings</text>
+  <text x="336" y="358" font-size="15" fill="#8b949e">listed hosts only</text>
+
+  <rect x="335" y="410" width="230" height="80" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="450" y="443" text-anchor="middle" font-size="20">Root-owned</text>
+  <text x="450" y="469" text-anchor="middle" font-size="15" fill="#8b949e">settings, hooks, helpers</text>
+
+  <!-- Column 1 -->
+  <rect x="630" y="150" width="160" height="80" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="710" y="183" text-anchor="middle" font-size="20">Notes repo</text>
+  <text x="710" y="209" text-anchor="middle" font-size="15" fill="#8b949e">a timer commits</text>
+  <rect x="630" y="290" width="160" height="80" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="710" y="323" text-anchor="middle" font-size="20">Code repos</text>
+  <text x="710" y="349" text-anchor="middle" font-size="15" fill="#8b949e">branches only</text>
+  <rect x="630" y="410" width="160" height="80" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="710" y="443" text-anchor="middle" font-size="20">Services</text>
+  <text x="710" y="469" text-anchor="middle" font-size="15" fill="#8b949e">own user, Podman</text>
+
+  <!-- Column 2 -->
+  <rect x="820" y="150" width="160" height="80" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="900" y="183" text-anchor="middle" font-size="20">Gitea</text>
+  <text x="900" y="209" text-anchor="middle" font-size="15" fill="#8b949e">localhost only</text>
+  <rect x="820" y="410" width="160" height="80" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="900" y="443" text-anchor="middle" font-size="20">Health check</text>
+  <text x="900" y="469" text-anchor="middle" font-size="15" fill="#8b949e">alerts my phone</text>
+
+  <!-- Outside -->
+  <text x="1030" y="280" font-size="15" fill="#8b949e">Outside services</text>
+  <rect x="1030" y="290" width="130" height="80" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/>
+  <text x="1095" y="323" text-anchor="middle" font-size="20">GitHub</text>
+  <text x="1095" y="349" text-anchor="middle" font-size="15" fill="#8b949e">pull requests</text>
+
+  <!-- Arrows -->
+  <g fill="none" stroke="#8b949e" stroke-width="2">
+    <path d="M205 235 H333" marker-end="url(#arrow)"/>
+    <path d="M205 370 H260 V235"/>
+    <path d="M565 235 H605"/>
+    <path d="M605 190 V450"/>
+    <path d="M605 190 H628" marker-end="url(#arrow)"/>
+    <path d="M605 330 H628" marker-end="url(#arrow)"/>
+    <path d="M605 450 H628" marker-end="url(#arrow)"/>
+    <path d="M790 330 H1028" marker-end="url(#arrow)"/>
+    <path d="M900 330 V232" marker-end="url(#arrow)"/>
+  </g>
+  <text x="905" y="356" text-anchor="middle" font-size="15" fill="#8b949e">pull request, asks me</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600"
+     font-family="DejaVu Sans" font-size="17" fill="#c9d1d9">
+  <rect width="1200" height="600" fill="#0d1117"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8b949e"/></marker>
+  </defs>
+  <text x="40" y="52" font-size="26">E-ticketing: the parts</text>
+  <text x="40" y="134" font-size="15" fill="#8b949e" text-anchor="start">Users</text>
+  <rect x="40" y="146" width="160" height="136" rx="14" fill="none" stroke="#7ee787" stroke-width="1.5" stroke-dasharray="8 6"/><text x="58" y="171" font-size="17" fill="#7ee787">At the gate</text>
+  <rect x="52" y="186" width="136" height="76" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/><text x="120.0" y="221.0" text-anchor="middle" font-size="19">Gate app</text><text x="120.0" y="244.0" text-anchor="middle" font-size="15" fill="#8b949e">phones, SQLite</text>
+  <rect x="52" y="336" width="136" height="76" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/><text x="120.0" y="371.0" text-anchor="middle" font-size="19">Admin</text><text x="120.0" y="394.0" text-anchor="middle" font-size="15" fill="#8b949e">dashboard</text>
+  <rect x="52" y="452" width="136" height="76" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/><text x="120.0" y="487.0" text-anchor="middle" font-size="19">Buyer</text><text x="120.0" y="510.0" text-anchor="middle" font-size="15" fill="#8b949e">browser</text>
+  <rect x="230" y="88" width="722" height="488" rx="14" fill="none" stroke="#f2cc60" stroke-width="1.5" stroke-dasharray="8 6"/><text x="248" y="113" font-size="17" fill="#f2cc60">AWS</text>
+  <rect x="248" y="128" width="520" height="168" rx="14" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-dasharray="8 6"/><text x="266" y="153" font-size="17" fill="#8b949e">VPC, private subnets</text>
+  <rect x="776" y="128" width="158" height="168" rx="14" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-dasharray="8 6"/><text x="794" y="153" font-size="17" fill="#8b949e">Public subnet</text>
+  <rect x="266" y="186" width="180" height="76" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/><text x="356.0" y="221.0" text-anchor="middle" font-size="19">API</text><text x="356.0" y="244.0" text-anchor="middle" font-size="15" fill="#8b949e">App Runner, Node.js</text>
+  <rect x="476" y="186" width="110" height="76" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/><text x="531.0" y="221.0" text-anchor="middle" font-size="19">Valkey</text><text x="531.0" y="244.0" text-anchor="middle" font-size="15" fill="#8b949e">ElastiCache</text>
+  <rect x="616" y="186" width="140" height="76" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/><text x="686.0" y="221.0" text-anchor="middle" font-size="19">PostgreSQL</text><text x="686.0" y="244.0" text-anchor="middle" font-size="15" fill="#8b949e">RDS</text>
+  <rect x="786" y="186" width="130" height="76" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/><text x="851.0" y="221.0" text-anchor="middle" font-size="19">NAT</text><text x="851.0" y="244.0" text-anchor="middle" font-size="15" fill="#8b949e">instance</text>
+  <rect x="476" y="336" width="110" height="76" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/><text x="531.0" y="371.0" text-anchor="middle" font-size="19">SQS</text><text x="531.0" y="394.0" text-anchor="middle" font-size="15" fill="#8b949e">slip queue</text>
+  <rect x="616" y="336" width="140" height="76" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/><text x="686.0" y="371.0" text-anchor="middle" font-size="19">Slip worker</text><text x="686.0" y="394.0" text-anchor="middle" font-size="15" fill="#8b949e">Lambda</text>
+  <rect x="266" y="452" width="180" height="76" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/><text x="356.0" y="487.0" text-anchor="middle" font-size="19">Web shop</text><text x="356.0" y="510.0" text-anchor="middle" font-size="15" fill="#8b949e">Amplify, CloudFront</text>
+  <rect x="476" y="452" width="110" height="76" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/><text x="531.0" y="487.0" text-anchor="middle" font-size="19">S3</text><text x="531.0" y="510.0" text-anchor="middle" font-size="15" fill="#8b949e">slip images</text>
+  <rect x="786" y="452" width="130" height="76" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/><text x="851.0" y="487.0" text-anchor="middle" font-size="19">EventBridge</text><text x="851.0" y="510.0" text-anchor="middle" font-size="15" fill="#8b949e">daily</text>
+  <text x="990" y="84" font-size="15" fill="#8b949e" text-anchor="start">Outside services</text>
+  <rect x="990" y="96" width="170" height="76" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/><text x="1075.0" y="131.0" text-anchor="middle" font-size="19">LINE</text><text x="1075.0" y="154.0" text-anchor="middle" font-size="15" fill="#8b949e">login</text>
+  <rect x="990" y="196" width="170" height="76" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/><text x="1075.0" y="231.0" text-anchor="middle" font-size="19">Telegram</text><text x="1075.0" y="254.0" text-anchor="middle" font-size="15" fill="#8b949e">manual review</text>
+  <rect x="990" y="336" width="170" height="76" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/><text x="1075.0" y="371.0" text-anchor="middle" font-size="19">Slip check</text><text x="1075.0" y="394.0" text-anchor="middle" font-size="15" fill="#8b949e">outside API</text>
+  <path d="M188 224 L264 224" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M188 374 L222 374 L222 246 L264 246" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M188 490 L264 490" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M120 528 L120 556 L531 556 L531 530" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="300" y="549" font-size="15" fill="#8b949e" text-anchor="middle">slip upload</text>
+  <path d="M300 452 L300 264" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M446 224 L474 224" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M430 262 L430 280 L666 280 L666 264" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M380 262 L380 374 L474 374" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M436 186 L436 168 L851 168 L851 184" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M586 374 L614 374" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M726 336 L726 264" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M650 412 L650 490 L588 490" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="600" y="482" font-size="15" fill="#8b949e" text-anchor="start">read</text>
+  <path d="M851 452 L851 392 L758 392" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M756 372 L988 372" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M756 350 L972 350 L972 256 L988 256" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="962" y="330" font-size="15" fill="#8b949e" text-anchor="end">unclear</text>
+  <path d="M916 230 L988 230" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M916 200 L962 200 L962 134 L988 134" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

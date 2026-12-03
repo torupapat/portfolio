@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 345" width="1200" height="345"
+     font-family="DejaVu Sans" font-size="18" fill="#c9d1d9">
+  <rect width="1200" height="345" fill="#0d1117"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8b949e"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="52" font-size="26">How I work</text>
+  <text x="1160" y="52" font-size="17" text-anchor="end" fill="#8b949e"><tspan fill="#79c0ff">blue</tspan>: AI agents   <tspan fill="#f2cc60">amber</tspan>: me</text>
+
+  <g>
+    <rect x="40" y="100" width="160" height="110" rx="10" fill="#161b22" stroke="#f2cc60" stroke-width="2"/>
+    <text x="120" y="144" text-anchor="middle" font-size="20">Learn</text>
+    <text x="120" y="172" text-anchor="middle" font-size="16" fill="#8b949e">the real workflow</text>
+  </g>
+  <g>
+    <rect x="232" y="100" width="160" height="110" rx="10" fill="#161b22" stroke="#f2cc60" stroke-width="2"/>
+    <text x="312" y="144" text-anchor="middle" font-size="20">Design</text>
+    <text x="312" y="172" text-anchor="middle" font-size="16" fill="#8b949e">decision log</text>
+  </g>
+  <g>
+    <rect x="424" y="100" width="160" height="110" rx="10" fill="#161b22" stroke="#79c0ff" stroke-width="2"/>
+    <text x="504" y="144" text-anchor="middle" font-size="20">Build</text>
+    <text x="504" y="172" text-anchor="middle" font-size="16" fill="#8b949e">on a branch</text>
+  </g>
+  <g>
+    <rect x="616" y="100" width="160" height="110" rx="10" fill="#161b22" stroke="#79c0ff" stroke-width="2"/>
+    <text x="696" y="144" text-anchor="middle" font-size="20">Test</text>
+    <text x="696" y="172" text-anchor="middle" font-size="16" fill="#8b949e">CI on each PR</text>
+  </g>
+  <g>
+    <rect x="808" y="100" width="160" height="110" rx="10" fill="#161b22" stroke="#f2cc60" stroke-width="2"/>
+    <text x="888" y="144" text-anchor="middle" font-size="20">Review</text>
+    <text x="888" y="172" text-anchor="middle" font-size="16" fill="#8b949e">I check the PR</text>
+  </g>
+  <g>
+    <rect x="1000" y="100" width="160" height="110" rx="10" fill="#161b22" stroke="#8b949e"/>
+    <text x="1080" y="144" text-anchor="middle" font-size="20">Ship</text>
+    <text x="1080" y="172" text-anchor="middle" font-size="16" fill="#8b949e">merge, deploy</text>
+  </g>
+
+  <line x1="200" y1="155" x2="230" y2="155" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="392" y1="155" x2="422" y2="155" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="584" y1="155" x2="614" y2="155" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="776" y1="155" x2="806" y2="155" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="968" y1="155" x2="998" y2="155" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Changes asked for in review go back to the build -->
+  <path d="M848 100 V76 H544 V98" fill="none" stroke="#f2cc60" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="696" y="70" text-anchor="middle" font-size="15" fill="#f2cc60">changes asked</text>
+
+  <!-- What went wrong feeds the next design -->
+  <path d="M1080 210 V290 H312 V212" fill="none" stroke="#8b949e" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+  <text x="696" y="318" text-anchor="middle" font-size="16" fill="#8b949e">what went wrong is written down and shapes the next design</text>
+</svg>

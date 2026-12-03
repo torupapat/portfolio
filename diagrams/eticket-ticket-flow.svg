@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640"
+     font-family="DejaVu Sans" font-size="16" fill="#c9d1d9">
+  <rect width="1200" height="640" fill="#0d1117"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8b949e"/>
+    </marker>
+  </defs>
+
+  <text x="32" y="48" font-size="26">A ticket's path</text>
+
+  <!-- Lane 1: buying, online -->
+  <text x="32" y="104" font-size="18" fill="#79c0ff">Buying (online)</text>
+
+  <g>
+    <rect x="32" y="124" width="160" height="96" rx="10" fill="#161b22" stroke="#8b949e"/>
+    <text x="112" y="164" text-anchor="middle" font-size="19">Order</text>
+    <text x="112" y="192" text-anchor="middle" fill="#8b949e">held 15 min</text>
+  </g>
+  <g>
+    <rect x="227" y="124" width="160" height="96" rx="10" fill="#161b22" stroke="#8b949e"/>
+    <text x="307" y="164" text-anchor="middle" font-size="19">Pay</text>
+    <text x="307" y="192" text-anchor="middle" fill="#8b949e">PromptPay, slip</text>
+  </g>
+  <g>
+    <rect x="422" y="124" width="160" height="96" rx="10" fill="#161b22" stroke="#8b949e"/>
+    <text x="502" y="164" text-anchor="middle" font-size="19">API</text>
+    <text x="502" y="192" text-anchor="middle" fill="#8b949e">new slip only</text>
+  </g>
+  <g>
+    <rect x="617" y="124" width="160" height="96" rx="10" fill="#161b22" stroke="#8b949e"/>
+    <text x="697" y="164" text-anchor="middle" font-size="19">Queue</text>
+    <text x="697" y="192" text-anchor="middle" fill="#8b949e">SQS</text>
+  </g>
+  <g>
+    <rect x="812" y="124" width="160" height="96" rx="10" fill="#161b22" stroke="#8b949e"/>
+    <text x="892" y="164" text-anchor="middle" font-size="19">Slip check</text>
+    <text x="892" y="192" text-anchor="middle" fill="#8b949e">Lambda</text>
+  </g>
+  <g>
+    <rect x="1007" y="124" width="160" height="96" rx="10" fill="#161b22" stroke="#79c0ff" stroke-width="2"/>
+    <text x="1087" y="164" text-anchor="middle" font-size="19">Ticket</text>
+    <text x="1087" y="192" text-anchor="middle" fill="#8b949e">once per order</text>
+  </g>
+
+  <line x1="192" y1="172" x2="225" y2="172" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="387" y1="172" x2="420" y2="172" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="582" y1="172" x2="615" y2="172" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="777" y1="172" x2="810" y2="172" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="972" y1="172" x2="1005" y2="172" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Manual review branch -->
+  <g>
+    <rect x="812" y="282" width="160" height="96" rx="10" fill="#161b22" stroke="#f2cc60" stroke-width="2"/>
+    <text x="892" y="322" text-anchor="middle" font-size="19">A person</text>
+    <text x="892" y="350" text-anchor="middle" fill="#8b949e">Telegram review</text>
+  </g>
+  <line x1="892" y1="220" x2="892" y2="280" stroke="#f2cc60" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="904" y="256" font-size="15" fill="#f2cc60">unclear</text>
+  <path d="M972 330 H1047 V222" fill="none" stroke="#f2cc60" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="1058" y="300" font-size="15" fill="#f2cc60">approve</text>
+
+  <!-- Hand-over to the gate -->
+  <path d="M1127 220 V412 H14 V520 H30" fill="none" stroke="#8b949e" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+  <text x="600" y="402" text-anchor="middle" font-size="15" fill="#8b949e">every issued ticket goes into the gate list</text>
+
+  <!-- Lane 2: at the gate, offline -->
+  <text x="32" y="452" font-size="18" fill="#7ee787">At the gate (works offline)</text>
+
+  <g>
+    <rect x="32" y="472" width="200" height="96" rx="10" fill="#161b22" stroke="#8b949e"/>
+    <text x="132" y="512" text-anchor="middle" font-size="19">Download</text>
+    <text x="132" y="540" text-anchor="middle" fill="#8b949e">all tickets, hashed</text>
+  </g>
+  <g>
+    <rect x="267" y="472" width="200" height="96" rx="10" fill="#161b22" stroke="#7ee787" stroke-width="2"/>
+    <text x="367" y="512" text-anchor="middle" font-size="19">Scan</text>
+    <text x="367" y="540" text-anchor="middle" fill="#8b949e">checked on phone</text>
+  </g>
+  <g>
+    <rect x="502" y="472" width="200" height="96" rx="10" fill="#161b22" stroke="#8b949e"/>
+    <text x="602" y="512" text-anchor="middle" font-size="19">Queue check-in</text>
+    <text x="602" y="540" text-anchor="middle" fill="#8b949e">local SQLite</text>
+  </g>
+  <g>
+    <rect x="737" y="472" width="200" height="96" rx="10" fill="#161b22" stroke="#8b949e"/>
+    <text x="837" y="512" text-anchor="middle" font-size="19">Sync</text>
+    <text x="837" y="540" text-anchor="middle" fill="#8b949e">every 30 s, no repeats</text>
+  </g>
+  <g>
+    <rect x="972" y="472" width="195" height="96" rx="10" fill="#161b22" stroke="#8b949e"/>
+    <text x="1069" y="512" text-anchor="middle" font-size="19">Server</text>
+    <text x="1069" y="540" text-anchor="middle" fill="#8b949e">1 entry per day</text>
+  </g>
+
+  <line x1="232" y1="520" x2="265" y2="520" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="467" y1="520" x2="500" y2="520" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="702" y1="520" x2="735" y2="520" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="937" y1="520" x2="970" y2="520" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <text x="32" y="612" font-size="15" fill="#8b949e">A scan never waits for the network. If two offline phones accept the same ticket, the server keeps one entry.</text>
+</svg>
